@@ -30,7 +30,7 @@ _Synced by AILeetHub._
 | 283 | [Move Zeroes](Two%20Pointers/0283-move-zeroes/) | Easy | Two Pointers | python |
 | 371 | [Sum of Two Integers](Bit%20Manipulation/0371-sum-of-two-integers/) | Medium | Bit Manipulation | c |
 | 485 | [Max Consecutive Ones](Array/0485-max-consecutive-ones/) | Easy | Array | python |
-| 509 | [Fibonacci Number](Dynamic%20Programming/0509-fibonacci-number/) | Easy | Dynamic Programming | c |
+| 509 | [Fibonacci Number](Dynamic%20Programming/0509-fibonacci-number/) | Easy | Dynamic Programming | Python3 |
 | 704 | [Binary Search](Binary%20Search/0704-binary-search/) | Easy | Binary Search | c |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](Math/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | c |
 | 1342 | [Number of Steps to Reduce a Number to Zero](Bit%20Manipulation/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy | Bit Manipulation | c |

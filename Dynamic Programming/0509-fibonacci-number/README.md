@@ -6,7 +6,7 @@
 
 ## Approach
 
-Accepted easy solution in c.
+Accepted easy solution in Python3.
 Relevant topics: Math, Dynamic Programming, Recursion, Memoization.
 
 ## Complexity
@@ -14,24 +14,20 @@ Relevant topics: Math, Dynamic Programming, Recursion, Memoization.
 - **Time:** _not analysed_
 - **Space:** _not analysed_
 
-## Solution (c)
+## Solution (Python3)
 
-```c
-int fib(int n){
-    int a = 0, b = 1, c;
-if(n<=0) return 0;
-if(n==1) return 1;
-for(int i = 2; i<=n;i++){
-    c= a+b;
-    a=b;
-    b = c;
-}
-return c;
-}
+```python
+class Solution(object):
+    def fib(self, n):
+        if n == 0 or n == 1:
+            return n
+        return self.fib(n-1) + self.fib(n-2)
+
+        
 ```
 
 ---
 
-**Runtime** 0 ms · **Memory** 7.7 MB
+**Runtime** 305 ms (beats 26.5%) · **Memory** 19.1 MB (beats 15.5%)
 
-<sub>Synced by AILeetHub on 2025-09-24.</sub>
+<sub>Synced by AILeetHub on 2026-12-28.</sub>
