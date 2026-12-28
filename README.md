@@ -42,3 +42,23 @@ _Synced by AILeetHub._
 | 3099 | [Harshad Number](Math/3099-harshad-number/) | Easy | Math | c |
 
 <!-- AILEETHUB:END -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0509-fibonacci-number) |
+<!---LeetCode Topics End-->
