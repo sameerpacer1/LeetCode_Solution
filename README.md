@@ -61,4 +61,16 @@ _Synced by AILeetHub._
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0509-fibonacci-number) |
+## Array
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0128-longest-consecutive-sequence) |
+## Hash Table
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0128-longest-consecutive-sequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/sameerpacer1/LeetCode_Solution/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
