@@ -4,9 +4,9 @@ _Synced by AILeetHub._
 
 <!-- AILEETHUB:START -->
 
-**30 problems solved**
+**31 problems solved**
 
-![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 23  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 7  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 0
+![Easy](https://img.shields.io/badge/Difficulty-Easy-00b8a3?style=flat-square) 23  ![Medium](https://img.shields.io/badge/Difficulty-Medium-ffc01e?style=flat-square) 8  ![Hard](https://img.shields.io/badge/Difficulty-Hard-ff375f?style=flat-square) 0
 
 | # | Problem | Difficulty | Topic | Language |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ _Synced by AILeetHub._
 | 70 | [Climbing Stairs](Dynamic%20Programming/0070-climbing-stairs/) | Easy | Dynamic Programming | c |
 | 81 | [Search in Rotated Sorted Array II](Binary%20Search/0081-search-in-rotated-sorted-array-ii/) | Medium | Binary Search | c |
 | 121 | [Best Time to Buy and Sell Stock](Dynamic%20Programming/0121-best-time-to-buy-and-sell-stock/) | Easy | Dynamic Programming | python3 |
+| 128 | [Longest Consecutive Sequence](Union-Find/0128-longest-consecutive-sequence/) | Medium | Union-Find | Python3 |
 | 136 | [Single Number](Bit%20Manipulation/0136-single-number/) | Easy | Bit Manipulation | c |
 | 189 | [Rotate Array](Two%20Pointers/0189-rotate-array/) | Medium | Two Pointers | c |
 | 191 | [Number of 1 Bits](Divide%20and%20Conquer/0191-number-of-1-bits/) | Easy | Divide and Conquer | c |
